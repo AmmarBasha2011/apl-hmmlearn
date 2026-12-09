@@ -1,18 +1,19 @@
 {
-  "name": "hmmlearn",
-  "version": "1.0.0",
-  "title": "مكتبة hmmlearn للغة APL",
-  "description": "نماذج ماركوف المخفية. كلمات عربية للغة APL تلف حزمة hmmlearn.",
-  "entry": "hmmlearn_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "hmmlearn"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "hmmlearn"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-hmmlearn"
+ "name": "hmmlearn",
+ "version": "1.0.0",
+ "title": "مكتبة hmmlearn للغة APL",
+ "description": "نماذج ماركوف المخفية. كلمات عربية للغة APL تلف حزمة hmmlearn.",
+ "entry": "hmmlearn_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "hmmlearn"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "hmmlearn"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-hmmlearn",
+ "package": "hmmlearn"
 }
